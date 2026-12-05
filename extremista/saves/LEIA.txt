@@ -1,0 +1,2 @@
+﻿Save 'Casa Jason' (capitulo 1, missao 'Gone Fishing'): perfil + SARC0001.
+O launcher copia isto para uma pasta de dados separada a cada partida no modo Casa Jason; seus saves nao sao tocados.
