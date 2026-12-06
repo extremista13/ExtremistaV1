@@ -17,6 +17,20 @@ Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** 
 
 **Começar agora:** siga o [Guia passo a passo](#guia-passo-a-passo-do-zero-até-jogar).
 
+## Status (RX 7600 8 GB, perfil Series S)
+
+| Etapa | Status | Observação |
+|---|---|---|
+| Carrega o executável (PE32+, imports, TLS, relocações) | ✅ | o código x86-64 original roda nativo |
+| Logos, introdução e menus | ✅ | |
+| Modo história / mundo aberto | ✅ | save Casa Jason incluído (capítulo 1) |
+| Andar, dirigir, missões | ✅ | sessão de 1h30 testada |
+| Desempenho | 🟡 | ~28 fps reais na cidade pesada (~56 na tela com FG), 35–37 voando |
+| Sessões longas | 🟡 | 1h30 testada; com 8 GB a VRAM fica no limite |
+| Perfil Series X | ❌ | não é o alvo, não testado |
+| Saída 1440p/4K no perfil Series S | ❌ | o próprio jogo recusa |
+| NVIDIA ou placas com mais VRAM | ❌ | não testado |
+
 ## Aviso: uso não comercial e detentores de direitos
 
 O ExtremistaV1 é um projeto educacional e de pesquisa de interoperabilidade, **estritamente não comercial**
