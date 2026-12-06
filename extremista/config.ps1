@@ -1,4 +1,4 @@
-﻿# ExtremistaV1: caminhos de quem usa. Nada aqui e fixo: o jogo vem do victory.toml (raiz do projeto) e os
+﻿# extreme: caminhos de quem usa. Nada aqui e fixo: o jogo vem do victory.toml (raiz do projeto) e os
 # dados/saves do padrao do ReVIctory (%LOCALAPPDATA%\revictory) ou do data_dir do victory.toml.
 # Na 1a vez o launcher (ou o jogar-extremista.ps1) pede o game_scarlett_master.exe e grava no victory.toml.
 # Para trocar o jogo depois: extremista\escolher-jogo.ps1

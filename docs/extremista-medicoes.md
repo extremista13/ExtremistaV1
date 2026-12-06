@@ -1,4 +1,4 @@
-# Medições do ExtremistaV1 (i5-12400F + RX 7600 8 GB)
+# Medições do extreme (i5-12400F + RX 7600 8 GB)
 
 Como medimos e o que deu cada teste. PC: Intel Core i5-12400F (6 núcleos / 12 threads), AMD Radeon RX 7600 8 GB,
 32 GB de RAM, Windows 10, monitor 75 Hz. Sempre no perfil **Series S**.
@@ -38,7 +38,7 @@ quadro (fora de menus e telas de carregamento). Os fps são reais, sem os quadro
 | 05/12 12:12 | **V1** | 2h29 | 1h23 | 1h22 | **27,9** |
 | **Total** | | **8h17** | **5h47** | **4h30** | |
 
-"Anterior" é a versão do ExtremistaV1 antes das correções do ReVictory-RDNA3 (mesma base ReVIctory 0.5.0 e mesma
+"Anterior" é a versão do extreme antes das correções do ReVictory-RDNA3 (mesma base ReVIctory 0.5.0 e mesma
 configuração). Nenhuma das quatro terminou em erro do jogo: o log não tem falha de acesso nem perda da placa, e o
 Visualizador de Eventos do Windows não registrou reset do driver de vídeo (evento 4101) nem falha do `victory.exe`
 nesse período. A sessão das 16:57 terminou normal (código 0); nas outras três o processo foi encerrado de fora (código
@@ -57,7 +57,7 @@ nesse período. A sessão das 16:57 terminou normal (código 0); nas outras trê
 
 ## Comparação com a larp 1.1.6-amd (mesmo PC, 05–06/12/2026)
 
-| | ExtremistaV1 | larp 1.1.6-amd |
+| | extreme | larp 1.1.6-amd |
 |---|---|---|
 | Mesma cena parada (~6,9 mil draws) | ~28 fps reais | ~32 fps reais (com `lod_scale = 0.5`) |
 | VRAM | ~5,5 GB, sem transbordar | ~7,2 GB + 1–1,8 GB na RAM compartilhada |

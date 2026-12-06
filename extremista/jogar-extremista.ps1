@@ -1,4 +1,4 @@
-﻿# Build: Extremista V1 - abre o jogo com a configuracao do ExtremistaV1 (Series S sempre).
+﻿# Build: extreme - abre o jogo com a configuracao do extreme (Series S sempre).
 # FSR 4 performance + Frame Generation, borderless, teto de 36,5 fps reais (73 na tela, dentro de 75 Hz FreeSync),
 # 6 threads de gravacao, limpeza da VRAM parada. Faz backup dos saves antes de abrir.
 # Uso: .\jogar-extremista.ps1                    (seus saves; FSR 4)

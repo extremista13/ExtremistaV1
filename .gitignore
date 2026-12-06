@@ -77,7 +77,7 @@ Thumbs.db
 .DS_Store
 /.claude
 
-# ExtremistaV1
+# extreme
 /extremista/monitor-gpu/
 *.orig
 *.antes-*

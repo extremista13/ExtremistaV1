@@ -1,4 +1,4 @@
-﻿# Launcher do ExtremistaV1 (Build: Extremista V1). Janela 740x470 no meio da tela. Aberto por abrir-launcher.vbs.
+﻿# Launcher do extreme (Build: extreme). Janela 740x470 no meio da tela. Aberto por abrir-launcher.vbs.
 # Caminhos em ..\config.ps1. Fundo opcional: coloque uma imagem fundo.jpg nesta pasta (sem ela, fundo em degrade).
 # "Comecar em": Inicio (seus saves) ou Save Casa Jason (capitulo 1, pasta de dados separada).
 # -Foto <png>: so desenha a janela num arquivo (para conferir o visual) e sai.
@@ -145,7 +145,7 @@ $xamlTexto = @'
         <TextBlock Text="GTA 6" FontSize="88" FontWeight="Black" Foreground="White">
           <TextBlock.Effect><DropShadowEffect Color="#FFFF3D7F" BlurRadius="34" ShadowDepth="0" Opacity="0.9"/></TextBlock.Effect>
         </TextBlock>
-        <TextBlock FontSize="34" FontWeight="Black" Foreground="#FFFFE3F0" Margin="4,-12,0,0"><Run Text="Build: " FontWeight="SemiBold" Foreground="#FFFFA6C9"/><Run Text="Extremista V1"/>
+        <TextBlock FontSize="34" FontWeight="Black" Foreground="#FFFFE3F0" Margin="4,-12,0,0"><Run Text="Build: " FontWeight="SemiBold" Foreground="#FFFFA6C9"/><Run Text="extreme"/>
           <TextBlock.Effect><DropShadowEffect Color="#FFFF3D7F" BlurRadius="22" ShadowDepth="0" Opacity="0.85"/></TextBlock.Effect>
         </TextBlock>
       </StackPanel>
