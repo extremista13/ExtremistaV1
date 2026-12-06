@@ -31,6 +31,19 @@ Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** 
 | Saída 1440p/4K no perfil Series S | ❌ | o próprio jogo recusa |
 | NVIDIA ou placas com mais VRAM | ❌ | não testado |
 
+### English summary
+
+ExtremistaV1 is a fork of **ReVIctory 0.5.0** (itself based on **VIctory**) tuned for **AMD Radeon 8 GB + Intel CPUs**,
+running the Xbox Series (Scarlett) dump of GTA 6 on Windows with the **Series S** profile. The title's x86-64 PE32+
+code runs natively; the engine reimplements the console platform (HLE of XGameRuntime, xmem, DirectStorage),
+translates D3D12.X command lists to host D3D12 and converts the console shaders (DXIL + RDNA2/GFX10) to host DXIL.
+
+- Measured on an i5-12400F + RX 7600 8 GB: ~28 real fps in the heavy city (~56 shown with FSR frame generation),
+  35–37 real fps while flying; the bottleneck is the CPU (~10 of 12 logical cores busy).
+- Our changes: ported upstream PRs (#41, #51, #69, #77, #113), ReVictory-RDNA3 fixes, an 8 GB VRAM profile,
+  a 27.4 ms frame cap for 75 Hz FreeSync, and a Windows launcher with save backups.
+- No game files are included. Build: `cargo build --locked --release -p victory`; tests: `cargo test --locked --workspace`.
+
 ## Aviso: uso não comercial e detentores de direitos
 
 O ExtremistaV1 é um projeto educacional e de pesquisa de interoperabilidade, **estritamente não comercial**
