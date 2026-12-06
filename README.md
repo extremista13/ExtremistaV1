@@ -105,6 +105,22 @@ Também portamos código destes projetos (créditos a eles):
 - Testado sem ganho (não use): `target-cpu=native`, LTO "fat", `VICTORY_SUBMIT_FRAMES=2`, `VICTORY_SUBMIT_DEPTH`,
   `VICTORY_LEVELS_ON_DEMAND` (estoura a VRAM), FG em compute assíncrono (PR #87).
 
+## Como funciona (resumo técnico)
+
+O executável do Xbox Series é uma imagem x86-64 (PE32+) feita para o Zen 2 do console, então o código do jogo
+roda **nativo**, sem emulação de CPU. O que muda é a plataforma por baixo, que o motor (do VIctory/ReVIctory)
+reimplementa:
+
+| Parte | Crate | O que faz |
+|---|---|---|
+| Carregador | `victory-pe`, `victory-loader` | lê a imagem PE32+, aplica as relocações, prepara o TLS e resolve os imports (IAT) do jogo |
+| Sistema do console (HLE) | `victory-hle` | implementação própria da API que o jogo importa: XGameRuntime (GameInput, saves, usuário), xmem (memória), DirectStorage, áudio XMA2, vídeo Bink, rede e armazenamento |
+| GPU | `victory-gpu` | traduz as command lists e os descriptor heaps do D3D12.X do console (`d3d12_xs`) para o D3D12 do PC, junto com a memória da GPU, o FSR e o Frame Generation |
+| Shaders | `victory-shader`, `victory-dxil` | converte os shaders do Xbox (contêiner DXBC/DXIL com código GFX10/RDNA2 pré-compilado) em DXIL para o PC, com cache de pipelines |
+| Formatos | `victory-formats` | texturas com tiling/swizzle do console, BCPack, codecs de áudio |
+| Recompilação | `victory-recomp` | recompila em Rust as funções mais quentes do jogo (tabelas de descritores, memória, render, culling, streaming) |
+| Dados do jogo | `victory-game`, `victory-pipeline` | contêineres RPF9 do jogo e conversão dos dados do seu dump para formatos do PC, num cache local (nada disso vai para o repositório) |
+
 ## Guia passo a passo (do zero até jogar)
 
 Nada aqui depende de um PC específico: os caminhos são os seus. Todos os comandos são para o **PowerShell**
