@@ -1,0 +1,51 @@
+Build: extreme - pasta pronta (ja compilada)
+============================================
+
+Nao vem nenhum arquivo do jogo. Voce precisa do seu proprio dump, a pasta com o game_scarlett_master.exe.
+Feito para placas AMD Radeon de 8 GB e processadores Intel, sempre no perfil Series S.
+
+COMO USAR
+---------
+1. Extraia o zip numa pasta sua, por exemplo C:\extreme. Evite a Area de Trabalho e o OneDrive.
+
+2. So na 1a vez: clique duas vezes em  "Preparar shaders (1a vez).exe".
+   - Ele pede o game_scarlett_master.exe do seu dump. Escolha uma vez: fica gravado no victory.toml.
+   - Depois traduz e aquece os shaders. Pode levar de 10 min a 1 h. Espere a janela terminar e feche-a.
+
+3. Para jogar, sempre: clique duas vezes em  "Jogar extreme.exe".
+   - Abre o launcher. Em "Comecar em" escolha:
+       Inicio           = seus saves
+       Save Casa Jason  = comeca na casa do Jason (pasta de dados separada; nao mexe nos seus saves)
+   - Clique em JOGAR.
+
+   Atalho na area de trabalho (opcional): clique duas vezes em extremista\criar-atalho.cmd
+
+AVISO DO WINDOWS
+----------------
+Como os .exe nao tem assinatura digital, o Windows pode mostrar "O Windows protegeu o computador".
+Clique em "Mais informacoes" e depois em "Executar assim mesmo". Os .exe so abrem o launcher em
+PowerShell que esta na pasta extremista\. O codigo deles esta em extremista\launcher\abrir.cs.
+
+O QUE PRECISA NO PC
+-------------------
+- Windows 10 ou 11 de 64 bits; placa AMD Radeon de 8 GB com o driver atualizado (testado na RX 7600).
+- 32 GB de RAM e arquivo de paginacao de 32 GB ou mais.
+- O D3D12Core.dll (Agility SDK 1.620, necessario no Windows 10) ja vem em target\release\D3D12\.
+
+ONDE FICAM AS COISAS
+--------------------
+- Saves: %LOCALAPPDATA%\revictory\data\7952987A\saves (o launcher tem o botao "Pasta dos saves")
+- Backup automatico dos saves antes de cada partida: %LOCALAPPDATA%\revictory\backup-saves
+- Logs: %LOCALAPPDATA%\revictory\logs
+- Trocar o jogo de pasta: rode extremista\escolher-jogo.ps1 ou apague o victory.toml
+
+CONFIGURACAO
+------------
+Series S, FSR 4 Performance + Frame Generation, tela sem borda e teto de 36,5 fps reais (73 na tela,
+pensado para monitor de 75 Hz). O guia completo e as dicas, como o teto para 60 Hz, estao no README.md.
+
+CODIGO E LICENCA
+----------------
+GPL-3.0. Codigo-fonte completo nesta pasta e em https://github.com/extremista13/extreme
+Base: ReVIctory 0.5.0 (ReTerryDavis), fork do VIctory (Marvisak). Creditos no README.md.
+Projeto estritamente nao comercial. Contato: isadorachata13@hotmail.com

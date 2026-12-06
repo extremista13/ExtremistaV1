@@ -22,9 +22,13 @@ Primeira versão pública, sobre o **ReVIctory 0.5.0**.
 - Perfil Series S fixo, FSR 4 + Frame Generation, limite de 27,4 ms (36,5 fps reais / 73 na tela, FreeSync 75 Hz).
 - Perfil de VRAM para placas de 8 GB (`VICTORY_VRAM_TARGET_PERCENT=80`, `VICTORY_TEXTURE_ROOM_PERCENT=88`).
 - Launcher para Windows: "Começar em" Início ou Save Casa Jason (pasta de dados separada), backup dos saves antes de
-  cada partida, atalho "GTA 6 - Extremista V1", escolha do `game_scarlett_master.exe` por janela.
+  cada partida, atalho "GTA 6 - extreme", escolha do `game_scarlett_master.exe` por janela.
 
 ### Documentação
 - Guia passo a passo do zero até jogar, tabela de status, resumo técnico, testes, resumo em inglês.
 - Medições e comparação com outras builds em `docs/extremista-medicoes.md`.
 - Sessões longas (3h34 seguidas, 5h47 no mundo somando 4 sessões) e as quatro barras do PortWatch no README.
+
+### Nome e pacote pronto
+- O projeto passa a se chamar **extreme** (repositório `extremista13/extreme`; os endereços antigos redirecionam).
+- Pacote pronto `extreme.zip` nas Releases, montado por `extremista\pacote\montar-pacote.ps1`.
