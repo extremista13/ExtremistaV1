@@ -1,4 +1,4 @@
-﻿# Roda junto com o jogo (chamado por jogar-revictory.ps1): a cada 30 s grava o uso da GPU (3D) do victory
+﻿# Roda junto com o jogo (chamado por jogar-extremista.ps1): a cada 30 s grava o uso da GPU (3D) do victory
 # e a memoria dele na placa (dedicated) e na RAM (shared), pelos contadores do Windows. Sai quando o jogo fecha.
 # Saida: <esta pasta>\monitor-gpu\gpu-AAAAMMDD-HHMMSS.csv
 $dir = Join-Path $PSScriptRoot 'monitor-gpu'
