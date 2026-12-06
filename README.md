@@ -117,6 +117,7 @@ Também portamos código destes projetos (créditos a eles):
 - O gargalo é a CPU: na cena pesada o processo usa ~10 dos 12 núcleos lógicos.
 - Testado sem ganho (não use): `target-cpu=native`, LTO "fat", `VICTORY_SUBMIT_FRAMES=2`, `VICTORY_SUBMIT_DEPTH`,
   `VICTORY_LEVELS_ON_DEMAND` (estoura a VRAM), FG em compute assíncrono (PR #87).
+- Método, números completos e comparação com a larp: [docs/extremista-medicoes.md](docs/extremista-medicoes.md).
 
 ## Como funciona (resumo técnico)
 
