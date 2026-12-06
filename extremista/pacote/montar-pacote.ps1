@@ -44,8 +44,17 @@ if ($LASTEXITCODE -ne 0) { throw 'csc falhou (Jogar)' }
 if ($LASTEXITCODE -ne 0) { throw 'csc falhou (Preparar)' }
 
 # 4. zip (caminhos com /, abre em qualquer extrator)
-Add-Type -AssemblyName System.IO.Compression.FileSystem
-[IO.Compression.ZipFile]::CreateFromDirectory($pasta, $zip, [IO.Compression.CompressionLevel]::Optimal, $true)
+# (o ZipFile.CreateFromDirectory do .NET Framework grava "\" nos caminhos; por isso as entradas sao feitas uma a uma)
+Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+$base = Split-Path $pasta -Leaf
+$fs = [IO.File]::Open($zip, [IO.FileMode]::CreateNew)
+$arc = New-Object IO.Compression.ZipArchive($fs, [IO.Compression.ZipArchiveMode]::Create)
+try {
+  foreach ($a in Get-ChildItem $pasta -Recurse -File) {
+    $nome = $base + '/' + $a.FullName.Substring($pasta.Length + 1).Replace('\', '/')
+    [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($arc, $a.FullName, $nome, [IO.Compression.CompressionLevel]::Optimal)
+  }
+} finally { $arc.Dispose(); $fs.Dispose() }
 $h = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
 $mb = [math]::Round((Get-Item $zip).Length / 1MB, 1)
 "pronto: $zip ($mb MB)"
