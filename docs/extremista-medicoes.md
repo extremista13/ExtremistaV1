@@ -54,6 +54,8 @@ nesse período. A sessão das 16:57 terminou normal (código 0); nas outras trê
 | Chaves RAGE9 de qualidade (PR #113: cascatas de sombra, distância do mundo, árvores) | não mudam os draws parado; ficam desligadas |
 | PRs #143, #128, #116, #142 do ReVIctory | ≈ −0,7 fps (#128 só corrige o céu piscando preto com `VICTORY_INPLACE=2`) |
 | `VICTORY_LEVELS_ON_DEMAND` | estoura a VRAM de 8 GB |
+| ReVIctory v0.6.0 (05/12) | 23,9–24,9 fps; a preparação dos quadros na CPU sobe para 21–23 ms |
+| ReVIctory `main` de 06/12 (985d218, mais funções recompiladas) | 25,5 fps contra 27,5 do extreme (3 rodadas intercaladas), mesmo com ~900 draws a menos; preparação na CPU 22–25 ms contra 12–15 ms, quedas para 9–11 fps e ~0,5 GB a mais de VRAM |
 
 ## Comparação com a larp 1.1.6-amd (mesmo PC, 05–06/12/2026)
 
