@@ -1,8 +1,8 @@
 //! In-game Account Picker overlay: shown when the title invokes
 //! `XUserAddAsync` without `AddDefaultUserSilently` (e.g. pressing **Y —
-//! Account Picker** on TGA's title screen).
+//! Account Picker** on GTA VI's title screen).
 //!
-//! Styled after the native TGA dusk-plum UI and navigable with Xbox
+//! Styled after the native GTA VI dusk-plum UI and navigable with Xbox
 //! controller (D-Pad / Left Stick / A / B), keyboard (Arrows / Enter / Esc),
 //! or mouse. While open, [`super::captured`] returns `true` so all title input
 //! is cleanly paused.

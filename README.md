@@ -1,6 +1,6 @@
 # Extremista Build V1
 
-Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** do TGA no PC.
+Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** do GTA 6 no PC.
 
 > ### 🎯 Foco: placas de vídeo **AMD Radeon com 8 GB** + processadores **Intel**
 > Todas as escolhas (limites de VRAM, FSR 4 + Frame Generation da AMD, threads, teto de fps) foram
@@ -163,7 +163,7 @@ Clique duas vezes em **`extremista\criar-atalho.cmd`**, ou:
 powershell -ExecutionPolicy Bypass -File extremista\criar-atalho.ps1
 ```
 
-Aparece o atalho **TGA - Extremista V1** (com o ícone do projeto) na área de trabalho.
+Aparece o atalho **GTA 6 - Extremista V1** (com o ícone do projeto) na área de trabalho.
 
 ### 8. Jogar
 Abra o atalho. Em **Começar em**, escolha:

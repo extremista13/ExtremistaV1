@@ -839,7 +839,7 @@ fn hud_anchor(corner: HudCorner, ticker: bool) -> (Align2, egui::Vec2) {
 }
 
 /// Paints crisp drop-shadow text for the Frameless HUD so numbers stay readable
-/// over bright city skies and dark interiors alike.
+/// over bright Vice City skies and dark interiors alike.
 fn shadow_text(painter: &egui::Painter, pos: Pos2, text: &str, font: FontId, color: Color32, shadow_alpha: f32) -> Rect {
     let shadow = rgba_f(0, 0, 0, shadow_alpha);
     painter.text(pos + vec2(1.0, 1.2), Align2::LEFT_CENTER, text, font.clone(), shadow);

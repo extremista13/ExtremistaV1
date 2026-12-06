@@ -154,7 +154,7 @@ measurements are made with:
 cargo build --locked --profile diag -p victory --features diagnostics
 .\scripts\play.ps1 -Shaders
 .\scripts\play.ps1 -WarmAll
-.\scripts\play.ps1 -Exe "C:\Games\TGA\game_scarlett_master.exe" -Log
+.\scripts\play.ps1 -Exe "C:\Games\GTA6\game_scarlett_master.exe" -Log
 ```
 
 Use your own executable's path; `-Build release` plays the release build. The script
@@ -240,7 +240,7 @@ Useful settings for `-More`:
 | `VICTORY_AMBIENT = '0'` | Turns off the lighting stand-in (the title's own indirect light only) |
 | `VICTORY_REFLECT_STANDIN = '0'` | Turns off the reflection stand-in |
 | `VICTORY_STARTUP_CARD = '1'` | Shows the startup progress card (off by default) |
-| `VICTORY_KBM_TGA = '1'` | PC-style keyboard and mouse on the stand-in pad: `F2` or `` ` `` toggles mouse look. Sensitivity: `VICTORY_MOUSE_SENS`; invert: `VICTORY_MOUSE_INVERT_Y = '1'` |
+| `VICTORY_KBM_GTA = '1'` | PC-style keyboard and mouse on the stand-in pad: `F2` or `` ` `` toggles mouse look. Sensitivity: `VICTORY_MOUSE_SENS`; invert: `VICTORY_MOUSE_INVERT_Y = '1'` |
 | `VICTORY_D3D12_ADAPTER = 'NVIDIA'` | Picks a GPU by index or part of its name (multi-GPU PCs) |
 | `VICTORY_SAFE_SINGLE_WAVE = '0'` | Disables NVIDIA Wave32 single-wave64 forward-branch widening (A/B debug) |
 | `VICTORY_GPU_RO_SKIP = '0'` | Disables NVIDIA GPU-read-only UAV write-range clipping (A/B debug) |

@@ -1,4 +1,4 @@
-﻿# Desenha o icone do launcher ("TGA" em degrade rosa/laranja sobre roxo) e grava icone.ico + icone.png.
+﻿# Desenha o icone do launcher ("GTA 6" em degrade rosa/laranja sobre roxo) e grava icone.ico + icone.png.
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
 $dir = Split-Path $MyInvocation.MyCommand.Path
 [xml]$x = @'
@@ -19,7 +19,7 @@ $dir = Split-Path $MyInvocation.MyCommand.Path
       </LinearGradientBrush>
     </Border.BorderBrush>
   </Border>
-  <TextBlock Text="TGA" FontFamily="Segoe UI" FontWeight="Black" FontSize="104" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,-14,0,0">
+  <Viewbox Margin="26,30,26,38"><TextBlock Text="GTA 6" FontFamily="Segoe UI" FontWeight="Black" FontSize="104">
     <TextBlock.Foreground>
       <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
         <GradientStop Color="#FFFFB3D1" Offset="0"/>
@@ -28,7 +28,7 @@ $dir = Split-Path $MyInvocation.MyCommand.Path
       </LinearGradientBrush>
     </TextBlock.Foreground>
     <TextBlock.Effect><DropShadowEffect Color="#FFFF3D7F" BlurRadius="24" ShadowDepth="0" Opacity="0.9"/></TextBlock.Effect>
-  </TextBlock>
+  </TextBlock></Viewbox>
 </Grid>
 '@
 $g = [Windows.Markup.XamlReader]::Load((New-Object System.Xml.XmlNodeReader $x))

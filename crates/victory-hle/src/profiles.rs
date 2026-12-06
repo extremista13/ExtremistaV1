@@ -21,7 +21,7 @@ pub const DEFAULT_GAMERTAG: &str = "Player";
 /// Folder under `<data>/<TitleId>/` holding custom save profiles.
 pub const PROFILES_SUBDIR: &str = "save-profiles";
 
-/// Maximum allowed profile name length (fits cleanly on TGA's title bar).
+/// Maximum allowed profile name length (fits cleanly on GTA VI's title bar).
 pub const MAX_NAME_LEN: usize = 24;
 
 /// Metadata for a save profile on disk.

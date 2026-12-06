@@ -13,7 +13,7 @@ $raiz    = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $xamlTexto = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="TGA" Icon="file:///PASTA_DO_LAUNCHER/icone.ico" Width="740" Height="470" WindowStyle="None" AllowsTransparency="True"
+        Title="GTA 6" Icon="file:///PASTA_DO_LAUNCHER/icone.ico" Width="740" Height="470" WindowStyle="None" AllowsTransparency="True"
         Background="Transparent" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" FontFamily="Segoe UI">
   <Window.Resources>
     <Style x:Key="Jogar" TargetType="Button">
@@ -142,7 +142,7 @@ $xamlTexto = @'
 
       <!-- titulo -->
       <StackPanel Margin="36,46,0,0" HorizontalAlignment="Left" VerticalAlignment="Top">
-        <TextBlock Text="TGA" FontSize="88" FontWeight="Black" Foreground="White">
+        <TextBlock Text="GTA 6" FontSize="88" FontWeight="Black" Foreground="White">
           <TextBlock.Effect><DropShadowEffect Color="#FFFF3D7F" BlurRadius="34" ShadowDepth="0" Opacity="0.9"/></TextBlock.Effect>
         </TextBlock>
         <TextBlock FontSize="34" FontWeight="Black" Foreground="#FFFFE3F0" Margin="4,-12,0,0"><Run Text="Build: " FontWeight="SemiBold" Foreground="#FFFFA6C9"/><Run Text="Extremista V1"/>

@@ -592,7 +592,7 @@ fn joaat(s: &str) -> u32 {
     h.wrapping_add(h << 15)
 }
 
-/// Known RAGE / TGA weather type names matched against `g_pWeatherTypeTable` hashes.
+/// Known RAGE / GTA weather type names matched against `g_pWeatherTypeTable` hashes.
 const KNOWN_WEATHER_NAMES: &[&str] = &[
     "EXTRASUNNY",
     "CLEAR",

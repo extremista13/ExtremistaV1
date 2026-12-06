@@ -218,7 +218,7 @@ hands DirectStorage with its zlib option (`victory-hle` `dstorage.rs` inflates t
 data can be read without the table, by offset:
 
 ```
-victory rpf-scan F:\TGA\TGA\data.rpf --out <folder of yours> --labels --find settings_menu
+victory rpf-scan F:\GTA\GTA6\data.rpf --out <folder of yours> --labels --find settings_menu
 ```
 
 writes `index.txt` (every stream: offset, size, first bytes), the streams holding a `--find`

@@ -28,7 +28,7 @@
 //! `VICTORY_SOFT_PAGES=2` also takes the title's own maps into its page
 //! pool (the reservations copies take their pages from) this way: they are
 //! mapped when the title's processor first touches them. Unset or `0`: off.
-//! (TGA makes one such map, before the first copy: level 2
+//! (Grand Theft Auto VI makes one such map, before the first copy: level 2
 //! takes nothing of it. Until 2026-11-28 this text had the title map into
 //! the pool with `XMemMapPhysicalPagesScatter`; it does not.)
 //!

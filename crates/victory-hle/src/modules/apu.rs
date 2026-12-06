@@ -10,7 +10,7 @@
 //! `VICTORY_APU_THREADS`, 4): a title's mixer thread queues a packet and
 //! comes back for its result, which is "pending" until it is decoded. A
 //! stream's commands always go to the same thread, in order. Measured
-//! 12/03 on TGA (xperf, a cutscene): decoding on the title's audio thread
+//! 12/03 on GTA6 (xperf, a cutscene): decoding on the title's audio thread
 //! was a third of that thread, the one core that stayed full. `0` decodes
 //! each command when it is queued, as before.
 #![allow(non_snake_case)]

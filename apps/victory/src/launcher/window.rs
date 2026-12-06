@@ -3,7 +3,7 @@
 //!
 //! Designed in the **Tactical Slate** aesthetic matching the in-game F1 & F3
 //! overlays: matte obsidian surfaces, architectural `1px` hairlines, sharp
-//! `2px` geometry, and disciplined Vice Amber accents — full-bleed city
+//! `2px` geometry, and disciplined Vice Amber accents — full-bleed Vice City
 //! waterfront artwork with the embedded ReVIctory emblem on Play, a 4-column
 //! hairline telemetry strip + command bar, structured single-column AAA
 //! Settings with inline descriptions, and a dedicated Save Profiles manager.
@@ -66,7 +66,7 @@ const TOP_H: i32 = 46;
 const DOCK_Y: i32 = 572;
 const DOCK_H: i32 = HEIGHT - DOCK_Y;
 
-// Embedded city waterfront background and ReVIctory emblem.
+// Embedded Vice City waterfront background and ReVIctory emblem.
 const BACKGROUND_BYTES: &[u8] = include_bytes!("../../assets/background.jpg");
 const LOGO_BYTES: &[u8] = include_bytes!("../../assets/logo.png");
 
@@ -3489,7 +3489,7 @@ mod tests {
 
         let dump_dir = std::env::var_os("VICTORY_LAUNCHER_SHOTS").map(std::path::PathBuf::from);
         let sample = Choices {
-            exe: r"C:\Games\TGA\game_scarlett_master.exe".into(),
+            exe: r"C:\Games\GTA6\game_scarlett_master.exe".into(),
             fsr: 1,
             fsr4: true,
             framegen: true,
