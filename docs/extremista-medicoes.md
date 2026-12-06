@@ -25,6 +25,25 @@ Como medimos e o que deu cada teste. PC: Intel Core i5-12400F (6 núcleos / 12 t
 
 **O gargalo é a CPU.** Por isso não ganhamos nada mudando o número de threads ou as opções de compilação.
 
+## Sessões longas
+
+Tiradas do log do jogo (uma linha de fps a cada ~5 s). "No mundo" conta as amostras com mais de mil draws por
+quadro (fora de menus e telas de carregamento). Os fps são reais, sem os quadros do Frame Generation.
+
+| Data | Versão | Jogo aberto | No mundo | Com a janela em foco | fps reais no mundo |
+|---|---|---|---|---|---|
+| 04/12 16:57 | anterior | 31 min | 29 min | 2 min | 25,8 |
+| 04/12 18:05 | anterior | **3h34** | 2h38 | 2h14 | 24,2 |
+| 04/12 21:48 | anterior | 1h43 | 1h17 | 52 min | 24,2 |
+| 05/12 12:12 | **V1** | 2h29 | 1h23 | 1h22 | **27,9** |
+| **Total** | | **8h17** | **5h47** | **4h30** | |
+
+"Anterior" é a versão do ExtremistaV1 antes das correções do ReVictory-RDNA3 (mesma base ReVIctory 0.5.0 e mesma
+configuração). Nenhuma das quatro terminou em erro do jogo: o log não tem falha de acesso nem perda da placa, e o
+Visualizador de Eventos do Windows não registrou reset do driver de vídeo (evento 4101) nem falha do `victory.exe`
+nesse período. A sessão das 16:57 terminou normal (código 0); nas outras três o processo foi encerrado de fora (código
+0xFFFFFFFF, sem nenhuma linha de erro antes).
+
 ## Testado sem ganho
 
 | Tentativa | Resultado |

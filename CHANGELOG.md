@@ -27,3 +27,4 @@ Primeira versão pública, sobre o **ReVIctory 0.5.0**.
 ### Documentação
 - Guia passo a passo do zero até jogar, tabela de status, resumo técnico, testes, resumo em inglês.
 - Medições e comparação com outras builds em `docs/extremista-medicoes.md`.
+- Sessões longas (3h34 seguidas, 5h47 no mundo somando 4 sessões) e as quatro barras do PortWatch no README.

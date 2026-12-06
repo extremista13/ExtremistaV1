@@ -38,12 +38,23 @@ Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** 
 | Carrega o executável (PE32+, imports, TLS, relocações) | ✅ | o código x86-64 original roda nativo |
 | Logos, introdução e menus | ✅ | |
 | Modo história / mundo aberto | ✅ | save Casa Jason incluído (capítulo 1) |
-| Andar, dirigir, missões | ✅ | sessão de 1h30 testada |
+| Andar, dirigir, missões | ✅ | 4 sessões longas em 04–05/12 |
 | Desempenho | 🟡 | ~28 fps reais na cidade pesada (~56 na tela com FG), 35–37 voando |
-| Sessões longas | 🟡 | 1h30 testada; com 8 GB a VRAM fica no limite |
+| Sessões longas | ✅ | 3h34 seguidas sem fechar sozinho; 5h47 no mundo somando 4 sessões (com 8 GB a VRAM fica perto do limite) |
 | Perfil Series X | ❌ | não é o alvo, não testado |
 | Saída 1440p/4K no perfil Series S | ❌ | o próprio jogo recusa |
 | NVIDIA ou placas com mais VRAM | ❌ | não testado |
+
+### Nas quatro barras do PortWatch (história, gráficos, desempenho, estabilidade)
+
+| Barra | Onde estamos | De onde vem |
+|---|---|---|
+| **História** | Primeiras missões: capítulo 1 (casa do Jason, missão "Gone Fishing") e mundo aberto livre | save Casa Jason incluído |
+| **Gráficos** | Perfil Series S completo: mundo, trânsito e iluminação do console. Diferenças: resolução interna menor (FSR 4) e menos detalhe ao longe (`VICTORY_LOD_SCALE=0.5`) | configuração em `extremista\jogar-extremista.ps1` |
+| **Desempenho** | **27,9 fps reais de média jogando** (83 min no mundo, 05/12; ~56 na tela com Frame Generation). Cidade pesada parado: ~28 | log do jogo, uma amostra a cada 5 s |
+| **Estabilidade** | **Mais de 4 h jogadas sem o jogo fechar sozinho**: 3h34 seguidas (04/12) e 2h29 (05/12); somando 4 sessões, 5h47 no mundo (4h30 com a janela em foco), sem erro e sem reset da placa de vídeo | logs do jogo e Visualizador de Eventos do Windows |
+
+Sessão por sessão em [docs/extremista-medicoes.md](docs/extremista-medicoes.md#sessões-longas).
 
 ### English summary
 
@@ -54,6 +65,8 @@ translates D3D12.X command lists to host D3D12 and converts the console shaders 
 
 - Measured on an i5-12400F + RX 7600 8 GB: ~28 real fps in the heavy city (~56 shown with FSR frame generation),
   35–37 real fps while flying; the bottleneck is the CPU (~10 of 12 logical cores busy).
+- Long sessions: 3h34 in one go, 5h47 in the world across 4 sessions (Dec 4–5), no crash and no GPU reset;
+  27.9 real fps average while playing (83 min in the world); story reached: chapter 1, first missions.
 - Light on mid-range PCs: ~5.5 GB of VRAM (capped at 80% of the card), nothing spilled to system RAM. On the same PC,
   larp 1.1.6-amd gets ~4 more fps standing but uses ~7.2 GB of VRAM plus ~1.7 GB spilled to shared system memory.
 - Our changes: ported upstream PRs (#41, #51, #69, #77, #113), ReVictory-RDNA3 fixes, an 8 GB VRAM profile,
