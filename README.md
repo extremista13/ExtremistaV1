@@ -240,6 +240,17 @@ powershell -ExecutionPolicy Bypass -File extremista\jogar-extremista.ps1 -Save c
   `extremista\launcher\` (recorte 1440x900 a partir do canto superior esquerdo).
 - **Atualizar**: `git pull` na pasta do projeto, compile de novo (passo 4) e prepare os shaders (passo 6).
 
+## Testes
+
+O código tem cerca de **1.770 testes unitários** (`#[test]`), herdados do VIctory/ReVIctory: carregador PE32+,
+HLE, tradução da GPU, shaders/DXIL e formatos de textura. Eles não precisam de nenhum arquivo do jogo:
+
+```powershell
+cargo test --locked --workspace
+```
+
+Para um crate só (mais rápido), por exemplo os shaders: `cargo test --locked -p victory-shader --lib`.
+
 ## Licença
 
 GPL-3.0, a mesma do ReVIctory e do VIctory (ver [LICENSE](LICENSE)). As mudanças estão descritas acima.
