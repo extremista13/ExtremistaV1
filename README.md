@@ -10,6 +10,20 @@ Versão pessoal ajustada para rodar o dump de **Xbox Series (perfil Series S)** 
 > PC de teste: **Intel Core i5-12400F (6 núcleos / 12 threads) + AMD Radeon RX 7600 8 GB**, 32 GB de RAM,
 > Windows 10, monitor 75 Hz.
 
+> ### 💻 Leve para PC médio
+> O ExtremistaV1 foi ajustado para **PC intermediário** (placa de 8 GB, processador de 6 núcleos): ele **cabe na
+> memória da placa**, em vez de transbordar para a RAM. No mesmo PC de teste, perfil Series S, comparado com a
+> larp 1.1.6-amd:
+>
+> | | **ExtremistaV1** | larp 1.1.6-amd |
+> |---|---|---|
+> | Memória de vídeo | **~5,5 GB**, com teto de 80% da placa, sem transbordar | ~7,2 GB + ~1,7 GB transbordando para a RAM (7,7 de 8 GB da placa ocupados) |
+> | Limite de fps | **36,5 reais / 73 na tela**, sob medida para 75 Hz | só 30, 40, 60, 120 ou 240 |
+> | fps reais na cidade pesada, parado | ~28 | ~32 (com `lod_scale = 0.5`) |
+>
+> A larp tira uns fps a mais parada, mas **pesa mais**: ocupa quase toda a memória da placa e joga o resto na RAM.
+> Método e números completos em [docs/extremista-medicoes.md](docs/extremista-medicoes.md).
+
 > **Não contém nenhum arquivo do jogo.** Você precisa do seu próprio dump (`game_scarlett_master.exe`
 > e os dados dele). Vem junto só um save de partida, o **Casa Jason** (capítulo 1), para começar direto.
 
@@ -40,6 +54,8 @@ translates D3D12.X command lists to host D3D12 and converts the console shaders 
 
 - Measured on an i5-12400F + RX 7600 8 GB: ~28 real fps in the heavy city (~56 shown with FSR frame generation),
   35–37 real fps while flying; the bottleneck is the CPU (~10 of 12 logical cores busy).
+- Light on mid-range PCs: ~5.5 GB of VRAM (capped at 80% of the card), nothing spilled to system RAM. On the same PC,
+  larp 1.1.6-amd gets ~4 more fps standing but uses ~7.2 GB of VRAM plus ~1.7 GB spilled to shared system memory.
 - Our changes: ported upstream PRs (#41, #51, #69, #77, #113), ReVictory-RDNA3 fixes, an 8 GB VRAM profile,
   a 27.4 ms frame cap for 75 Hz FreeSync, and a Windows launcher with save backups.
 - No game files are included. Build: `cargo build --locked --release -p victory`; tests: `cargo test --locked --workspace`.
